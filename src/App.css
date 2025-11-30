@@ -1,0 +1,15 @@
+
+*{
+  background-color: white;
+  color: black;
+}
+.side {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  margin-left: 0;
+  flex: 1;
+  padding: 20px;
+}
